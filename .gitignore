@@ -1,0 +1,5 @@
+# Data runtime Prometheus — jangan di-commit
+prometheus-data/
+grafana/data
+# Environment (berisi konfigurasi sensitif)
+.env
